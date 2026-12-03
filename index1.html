@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EcoChallenge : des défis écologiques quotidiens, des points fictifs et un suivi de progression.">
+  <title>EcoChallenge | Accueil</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="user" id="userBox" hidden><span class="user__avatar" id="userAvatar" aria-hidden="true"></span><span class="user__text"><b id="userName"></b><small id="userMail"></small></span></div>
+      <a class="logo" href="#accueil"><span aria-hidden="true">🌱</span> Eco<b>Challenge</b></a>
+      <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+      <nav class="nav" id="menu" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#defis">Défis</a>
+        <a href="#animaux">Animaux</a>
+        <a href="#parcours">Mon parcours</a>
+        <a href="#classement">Classement</a>
+        <a href="#conseils">Conseils</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span class="pill" title="Vos points"><span id="headerPoints">0</span> pts</span>
+      <button class="btn" id="loginBtn" type="button">Connexion</button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème">🌙</button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+
+    <section class="page" id="page-accueil" data-title="Accueil">
+      <div class="hero">
+        <div class="container hero__grid">
+          <div>
+            <p class="eyebrow">Un geste par jour, un impact durable</p>
+            <h1>Faites grandir votre <em>forêt intérieure</em></h1>
+            <p class="lead">Relevez des défis simples, gagnez des points et regardez votre arbre pousser à chaque action.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="#defis">Explorer les défis</a>
+              <a class="btn btn--ghost" href="#parcours">Voir mon arbre</a>
+            </div>
+          </div>
+          <article class="featured" aria-live="polite">
+            <p class="eyebrow">⭐ Défi de la semaine</p>
+            <div id="featured"></div>
+            <div class="actions"><button class="btn" id="nextFeatured" type="button">Autre défi →</button></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container section">
+        <a class="rescue" href="#animaux"><span class="rescue__art" aria-hidden="true"><svg viewBox="0 0 120 90"><path fill="#e8984f" d="M30 42 28 8l22 17h20L92 8l-2 34a32 30 0 1 1-60 0Z"/><circle cx="47" cy="47" r="5"/><circle cx="73" cy="47" r="5"/><path d="M55 59h10l-5 6Z" fill="#8a3b3b"/><path stroke="#5a3a22" stroke-width="2" d="M45 62 14 57M45 68 17 75M75 62l31-5M75 68l28 7"/></svg><svg viewBox="0 0 120 90"><ellipse cx="60" cy="48" rx="33" ry="37" fill="#d9b98c"/><ellipse cx="25" cy="38" rx="12" ry="28" fill="#7a5132" transform="rotate(18 25 38)"/><ellipse cx="95" cy="38" rx="12" ry="28" fill="#7a5132" transform="rotate(-18 95 38)"/><circle cx="48" cy="39" r="5"/><circle cx="72" cy="39" r="5"/><ellipse cx="60" cy="57" rx="9" ry="6"/><path fill="#e56b6f" d="M52 70h16q-1 17-8 17t-8-17Z"/></svg></span><span><strong>Plus d'humanité dans la nature</strong>Offrez de l'eau, un repas et de l'attention aux animaux errants.</span></a>
+        <h2>Six terrains d'action</h2>
+        <p class="muted">Choisissez une catégorie pour découvrir ses défis.</p>
+        <div class="grid grid--categories"><button class="category" type="button" data-pick="Énergie"><span aria-hidden="true">⚡</span><strong>Énergie</strong><small>3 défis</small></button><button class="category" type="button" data-pick="Eau"><span aria-hidden="true">💧</span><strong>Eau</strong><small>3 défis</small></button><button class="category" type="button" data-pick="Mobilité"><span aria-hidden="true">🚲</span><strong>Mobilité</strong><small>3 défis</small></button><button class="category" type="button" data-pick="Déchets"><span aria-hidden="true">♻️</span><strong>Déchets</strong><small>3 défis</small></button><button class="category" type="button" data-pick="Consommation"><span aria-hidden="true">🛒</span><strong>Consommation</strong><small>4 défis</small></button><button class="category" type="button" data-pick="Animaux"><span aria-hidden="true">🐾</span><strong>Animaux</strong><small>4 défis</small></button></div>
+      </div>
+
+      <div class="container section">
+        <h2>La communauté en chiffres</h2>
+        <p class="notice">ℹ️ Statistiques fictives : il s'agit d'une simulation pédagogique.</p>
+        <div class="grid grid--stats">
+          <div class="stat"><strong class="count" style="--to:2480" aria-label="2480"></strong><span>participants</span></div>
+          <div class="stat"><strong class="count" style="--to:9315" aria-label="9315"></strong><span>défis terminés</span></div>
+          <div class="stat"><strong class="count" style="--to:18600" aria-label="18600"></strong><span>litres d'eau économisés</span></div>
+          <div class="stat"><strong class="count" style="--to:1270" aria-label="1270"></strong><span>kg de CO₂ évités</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page container section" id="page-defis" data-title="Défis" hidden>
+      <h1>Catalogue des défis</h1>
+      <form class="toolbar" id="filters" role="search">
+        <label>Recherche<input type="search" id="search" placeholder="eau, vélo, compost…"></label>
+        <label>Catégorie<select id="fCategory"><option value="">Toutes</option><option>Énergie</option><option>Eau</option><option>Mobilité</option><option>Déchets</option><option>Consommation</option><option>Animaux</option></select></label>
+        <label>Difficulté<select id="fDifficulty"><option value="">Toutes</option><option>Facile</option><option>Moyen</option><option>Difficile</option></select></label>
+        <label>Trier par<select id="sort">
+          <option value="pts-desc">Points (décroissant)</option>
+          <option value="pts-asc">Points (croissant)</option>
+          <option value="days-asc">Durée (la plus courte)</option>
+          <option value="days-desc">Durée (la plus longue)</option>
+        </select></label>
+        <button class="btn btn--ghost" type="reset">Réinitialiser</button>
+      </form>
+      <p class="muted" id="resultCount" aria-live="polite"></p>
+      <div class="grid grid--cards" id="catalogue"></div>
+      <div class="empty" id="noResult" hidden>
+        <p>🍂 Aucun défi trouvé.</p>
+        <button class="btn btn--primary" type="reset" form="filters">Réinitialiser les filtres</button>
+      </div>
+    </section>
+
+    <section class="page container section" id="page-animaux" data-title="Animaux à sauver" hidden>
+      <h1>🐾 Animaux à sauver</h1>
+      <p class="notice">ℹ️ Simulation : les signalements et commentaires restent dans ce navigateur. Aucune alerte n'est envoyée. En cas d'urgence, contactez un vétérinaire ou une association locale.</p>
+      <form class="panel form" id="petForm">
+        <h2 class="full">Signaler un animal</h2>
+        <label>Animal<select name="kind"><option value="cat">Chat</option><option value="dog">Chien</option></select></label>
+        <label>Besoin<select name="need"><option>Nourriture</option><option>Eau</option><option>Nourriture et eau</option><option>Soins</option></select></label>
+        <label class="full">Localisation<input name="place" id="place" required minlength="3" maxlength="80" placeholder="Quartier, rue, ville"></label>
+        <button class="btn full" type="button" id="geoBtn">📍 Utiliser ma position</button>
+        <label class="full">Description<textarea name="info" required minlength="5" maxlength="200" rows="3"></textarea></label>
+        <label class="full">Photo (facultative)<input type="file" name="photo" accept="image/*"></label>
+        <button class="btn btn--primary full" type="submit">Publier le signalement</button>
+        <p class="success full" id="petMsg" role="status"></p>
+      </form>
+      <h2>Ils ont besoin de nous</h2>
+      <div class="grid grid--cards" id="pets"></div>
+      <svg width="0" height="0" aria-hidden="true"><symbol id="art-cat" viewBox="0 0 120 90"><path fill="#e8984f" d="M30 42 28 8l22 17h20L92 8l-2 34a32 30 0 1 1-60 0Z"/><circle cx="47" cy="47" r="5"/><circle cx="73" cy="47" r="5"/><path d="M55 59h10l-5 6Z" fill="#8a3b3b"/><path stroke="#5a3a22" stroke-width="2" d="M45 62 14 57M45 68 17 75M75 62l31-5M75 68l28 7"/></symbol><symbol id="art-dog" viewBox="0 0 120 90"><ellipse cx="60" cy="48" rx="33" ry="37" fill="#d9b98c"/><ellipse cx="25" cy="38" rx="12" ry="28" fill="#7a5132" transform="rotate(18 25 38)"/><ellipse cx="95" cy="38" rx="12" ry="28" fill="#7a5132" transform="rotate(-18 95 38)"/><circle cx="48" cy="39" r="5"/><circle cx="72" cy="39" r="5"/><ellipse cx="60" cy="57" rx="9" ry="6"/><path fill="#e56b6f" d="M52 70h16q-1 17-8 17t-8-17Z"/></symbol></svg>
+    </section>
+
+    <section class="page container section" id="page-parcours" data-title="Mon parcours" hidden>
+      <h1>Mon parcours</h1>
+      <div class="journey">
+        <figure class="panel tree">
+          <svg viewBox="0 0 240 240" role="img" aria-labelledby="treeCaption">
+            <ellipse cx="120" cy="215" rx="90" ry="14" class="tree__soil"/>
+            <g id="treeShape">
+              <path class="tree__trunk" d="M110 215 Q116 170 112 125 L128 125 Q124 170 130 215Z"/>
+              <g><circle class="leaf" cx="120" cy="112" r="30"/><circle class="leaf" cx="90" cy="125" r="24"/><circle class="leaf" cx="150" cy="122" r="25"/><circle class="leaf" cx="104" cy="85" r="28"/><circle class="leaf" cx="140" cy="82" r="29"/><circle class="leaf" cx="72" cy="98" r="22"/><circle class="leaf" cx="170" cy="94" r="23"/><circle class="leaf" cx="120" cy="55" r="30"/><circle class="leaf" cx="88" cy="60" r="21"/><circle class="leaf" cx="154" cy="55" r="22"/></g>
+            </g>
+          </svg>
+          <figcaption id="treeCaption">Votre arbre grandit avec vos points.</figcaption>
+        </figure>
+        <div class="panel">
+          <p class="eyebrow">Total acquis</p>
+          <p class="score"><span id="totalPoints">0</span> points</p>
+          <label for="progress" id="progressLabel"></label>
+          <progress id="progress" max="100" value="0"></progress>
+          
+          <div class="actions">
+            <button class="btn btn--ghost" type="button" id="demoBtn">Charger la démo</button>
+            <button class="btn btn--danger" type="button" id="resetBtn">Effacer mon parcours</button>
+          </div>
+        </div>
+      </div>
+      <h2>Badges de récompense</h2>
+      <div class="grid grid--badges"><div class="badge" data-points="20"><span aria-hidden="true">🌰</span><b>Graine</b><br><small>20 points</small></div><div class="badge" data-points="100"><span aria-hidden="true">🌱</span><b>Pousse</b><br><small>100 points</small></div><div class="badge" data-points="250"><span aria-hidden="true">🌿</span><b>Arbuste</b><br><small>250 points</small></div><div class="badge" data-points="450"><span aria-hidden="true">🌳</span><b>Arbre</b><br><small>450 points</small></div><div class="badge" data-points="700"><span aria-hidden="true">🏆</span><b>Gardien</b><br><small>700 points</small></div></div>
+      <h2>Mes défis</h2>
+      <div class="tabs" id="tabs" role="group" aria-label="Filtrer par statut">
+        <button type="button" data-tab="active" aria-pressed="true">En cours</button>
+        <button type="button" data-tab="done" aria-pressed="false">Terminés</button>
+        <button type="button" data-tab="dropped" aria-pressed="false">Abandonnés</button>
+      </div>
+      <div class="grid grid--cards" id="myChallenges"></div>
+    </section>
+
+    <section class="page container section" id="page-classement" data-title="Classement" hidden>
+      <h1>Classement</h1>
+      <p class="notice">ℹ️ Les participants sont fictifs. Seul votre profil évolue, dans ce navigateur.</p>
+      <form class="toolbar" id="profileForm">
+        <label>Votre pseudo<input id="pseudo" name="pseudo" maxlength="20" minlength="2" pattern=".*\S.*\S.*" required aria-describedby="pseudo-error"><small class="error" id="pseudo-error"></small></label>
+        <button class="btn btn--primary" type="submit">Enregistrer</button>
+      </form>
+      <ol class="podium" id="podium" aria-label="Podium"></ol>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Rang</th><th scope="col">Participant</th><th scope="col">Points</th></tr></thead>
+          <tbody id="ranking"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="page container section" id="page-conseils" data-title="Conseils" hidden>
+      <h1>Conseils pratiques</h1>
+      <div class="tabs tipfilter" role="radiogroup" aria-label="Catégorie de conseils"><label><input type="radio" name="tip" value="all" checked>Tous</label><label><input type="radio" name="tip" value="Énergie">Énergie</label><label><input type="radio" name="tip" value="Eau">Eau</label><label><input type="radio" name="tip" value="Mobilité">Mobilité</label><label><input type="radio" name="tip" value="Déchets">Déchets</label><label><input type="radio" name="tip" value="Consommation">Consommation</label><label><input type="radio" name="tip" value="Animaux">Animaux</label></div>
+      <div class="grid grid--cards" id="tips"><article class="card" data-tip="Animaux"><p class="eyebrow">Animaux</p><h3>Aider sans nuire</h3><p>Eau fraîche et nourriture adaptée à l'espèce. Jamais de chocolat, d'oignon ni d'os cuits. Restez à distance d'un animal effrayé ou blessé et appelez un vétérinaire ou une association.</p></article><article class="card" data-tip="Énergie"><p class="eyebrow">Énergie</p><h3>Chasser les veilles</h3><p>Une multiprise à interrupteur coupe plusieurs appareils.</p></article><article class="card" data-tip="Eau"><p class="eyebrow">Eau</p><h3>Traquer les fuites</h3><p>Comparez le compteur le soir et le matin.</p></article><article class="card" data-tip="Mobilité"><p class="eyebrow">Mobilité</p><h3>Regrouper ses trajets</h3><p>Planifiez vos courses en une seule sortie.</p></article><article class="card" data-tip="Déchets"><p class="eyebrow">Déchets</p><h3>Réduire à la source</h3><p>Préférez le vrac aux emballages.</p></article><article class="card" data-tip="Consommation"><p class="eyebrow">Consommation</p><h3>La règle des 48 h</h3><p>Attendez avant un achat non essentiel.</p></article></div>
+      <div class="panel quiz">
+        <h2>Quiz : êtes-vous éco-futé ?</h2>
+        <form id="quiz">
+          <fieldset><legend>1. Quel geste économise le plus d'eau ?</legend><label class="choice"><input type="radio" name="q0" value="0" required> Un bain</label><label class="choice"><input type="radio" name="q0" value="1" required> Une douche courte</label><label class="choice"><input type="radio" name="q0" value="0" required> Un robinet ouvert</label></fieldset><fieldset><legend>2. Que mettre au compost ?</legend><label class="choice"><input type="radio" name="q1" value="1" required> Des épluchures</label><label class="choice"><input type="radio" name="q1" value="0" required> Une pile</label><label class="choice"><input type="radio" name="q1" value="0" required> Une canette</label></fieldset><fieldset><legend>3. Quel transport émet le moins de CO₂ ?</legend><label class="choice"><input type="radio" name="q2" value="0" required> La voiture</label><label class="choice"><input type="radio" name="q2" value="0" required> La moto</label><label class="choice"><input type="radio" name="q2" value="1" required> Le vélo</label></fieldset><fieldset><legend>4. Un appareil en veille…</legend><label class="choice"><input type="radio" name="q3" value="0" required> ne consomme jamais</label><label class="choice"><input type="radio" name="q3" value="1" required> peut consommer</label><label class="choice"><input type="radio" name="q3" value="0" required> produit de l'énergie</label></fieldset><fieldset><legend>5. Meilleur réflexe face aux déchets ?</legend><label class="choice"><input type="radio" name="q4" value="1" required> Les réduire</label><label class="choice"><input type="radio" name="q4" value="0" required> Les brûler</label><label class="choice"><input type="radio" name="q4" value="0" required> Tout mélanger</label></fieldset>
+          
+          <div class="actions">
+            <button class="btn btn--primary" type="submit" id="quizSubmit">Corriger</button>
+            <button class="btn btn--ghost" type="reset">Recommencer</button>
+          </div>
+          <p class="quiz__score" id="quizScore" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="page container section" id="page-contact" data-title="Contact" hidden>
+      <h1>Contactez-nous</h1>
+      <p class="notice">ℹ️ Simulation : aucun e-mail n'est envoyé. Le message reste dans votre navigateur.</p>
+      <form class="panel form" id="contactForm">
+        <label>Nom<input name="name" required minlength="2" autocomplete="name"></label>
+        <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+        <label class="full">Sujet<input name="subject" required minlength="3"></label>
+        <label class="full">Message<textarea name="message" rows="5" required minlength="20" maxlength="600" placeholder="20 caractères minimum"></textarea></label>
+        <button class="btn btn--primary full" type="submit">Valider le message</button>
+        <p class="success full" id="contactSuccess" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p><b>EcoChallenge</b> · Projet pédagogique · Données fictives · 2026–2027</p></div>
+  </footer>
+
+  <dialog id="login" aria-labelledby="loginTitle">
+    <form id="loginForm">
+      <div class="login__art" aria-hidden="true">🌳</div>
+      <h2 id="loginTitle">Bienvenue !</h2>
+      <p class="notice">Connexion virtuelle : aucun vrai compte. N'utilisez pas un vrai mot de passe.</p>
+      <label>Pseudo<input id="loginName" required maxlength="20" pattern=".*\S.*\S.*" autocomplete="off"></label>
+      <label>E-mail fictif<input id="loginMail" type="email" required maxlength="60" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" autocomplete="off" placeholder="nom@exemple.com"></label>
+      <label>Mot de passe fictif<input type="password" required minlength="4" autocomplete="off" placeholder="4 caractères au choix"></label>
+      <div class="actions"><button class="btn btn--primary" type="submit">Se connecter</button><button class="btn" type="button" id="loginClose">Continuer en visiteur</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <button class="icon-btn modal__close" type="button" id="closeModal" aria-label="Fermer">✕</button>
+    <div id="modalBody"></div>
+  </dialog>
+  
+  <noscript><p class="container">Veuillez activer JavaScript pour utiliser EcoChallenge.</p></noscript>
+  <script src="web1.js"></script>
+</body>
+</html>
